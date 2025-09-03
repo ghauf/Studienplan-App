@@ -2,6 +2,8 @@
 
 Eine übersichtliche und intuitive Android-App, die speziell für Studierende entwickelt wurde, um Universitätsalltag und private Termine effizient zu verwalten. Entwickelt als Projektarbeit für das Modul "Programmierung 3" an der Hochschule Osnabrück.
 
+Für Src-Code: Studienplan/app/src/main/java/com/example
+
 ## Funktionen
 
 *   **Wochen- & Monatsansicht:** Erhalte eine detaillierte Übersicht deiner Woche oder eine kompakte Zusammenfassung deines gesamten Monats.
