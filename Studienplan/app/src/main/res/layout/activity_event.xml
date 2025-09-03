@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Obere Leiste -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X"
+            android:textColor="@color/black"
+            android:textSize="25dp"
+            android:background="@android:color/transparent"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <CheckBox
+            android:id="@+id/onlyWeekCheckbox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/secondary"
+            android:text="Nur KW"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Dauertermin Layout -->
+            <LinearLayout
+                android:id="@+id/durationDateLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/startDateInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Startdatum"
+                    android:focusable="false"
+                    android:clickable="true"/>
+                <EditText
+                    android:id="@+id/endDateInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enddatum"
+                    android:focusable="false"
+                    android:clickable="true"/>
+            </LinearLayout>
+
+
+            <!-- Eventname -->
+            <EditText
+                android:id="@+id/eventNameText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Eventname"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Start/Endzeit -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/editStartTime"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Startzeit"
+                    android:focusable="false"
+                    android:clickable="true"/>
+
+                <EditText
+                    android:id="@+id/editEndTime"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Endzeit"
+                    android:focusable="false"
+                    android:clickable="true"/>
+            </LinearLayout>
+
+            <!-- Datum -->
+            <EditText
+                android:id="@+id/editDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Datum"
+                android:focusable="false"
+                android:clickable="true"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Whole day Switch -->
+            <Switch
+                android:id="@+id/switchToggle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ganztägig"
+                android:layout_marginBottom="16dp"/>
+            <Switch
+                android:id="@+id/repeatToggle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Wiederholen"
+                android:layout_marginBottom="17dp"/>
+
+            <!-- Notizen -->
+            <EditText
+                android:id="@+id/notesText"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:hint="Notizen"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Save Button immer unten -->
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Speichern"
+        android:textSize="20sp"
+        android:backgroundTint="@color/primary"/>
+
+</LinearLayout>

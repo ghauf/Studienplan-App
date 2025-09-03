@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- Week Header with Navigation Arrows -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+
+        <!-- Left Arrow -->
+        <Button
+            android:id="@+id/btnPrevWeek"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="◀"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:padding="8dp"
+            android:backgroundTint="@color/primary"
+            />
+
+        <!-- Week Number -->
+        <TextView
+            android:id="@+id/tvWeekHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="KW 46"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+        <!-- Right Arrow -->
+        <Button
+            android:id="@+id/btnNextWeek"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="▶"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:padding="8dp"
+            android:backgroundTint="@color/primary"
+            />
+
+    </LinearLayout>
+
+    <!-- Week Days Header -->
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:stretchColumns="*">
+
+        <TableRow>
+            <TextView android:id="@+id/tvMon" android:text="Mo" android:gravity="center" android:textStyle="bold"/>
+
+            <TextView android:id="@+id/tvTue" android:text="Die" android:gravity="center" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvWed" android:text="Mi" android:gravity="center" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvThu" android:text="Do" android:gravity="center" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvFri" android:text="Fr" android:gravity="center" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvSat" android:text="Sa" android:gravity="center" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvSun" android:text="So" android:gravity="center" android:textStyle="bold"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:id="@+id/tvMonDate" android:text="1" android:gravity="center"/>
+            <TextView android:id="@+id/tvTueDate" android:text="2" android:gravity="center"/>
+            <TextView android:id="@+id/tvWedDate" android:text="3" android:gravity="center"/>
+            <TextView android:id="@+id/tvThuDate" android:text="4" android:gravity="center"/>
+            <TextView android:id="@+id/tvFriDate" android:text="5" android:gravity="center"/>
+            <TextView android:id="@+id/tvSatDate" android:text="6" android:gravity="center"/>
+            <TextView android:id="@+id/tvSunDate" android:text="7" android:gravity="center"/>
+        </TableRow>
+    </TableLayout>
+
+
+    <!-- RecyclerView for events -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/eventsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Add Event Button -->
+
+    <Button
+        android:id="@+id/btnHolidays"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="15dp"
+        android:backgroundTint="#FF6B6B"
+        android:text="🎉"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/btnAddEvent"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_gravity="end"
+        android:backgroundTint="@android:color/transparent"
+        android:text="+"
+        android:textColor="@color/secondary"
+        android:textSize="50sp" />
+
+    <Button
+        android:id="@+id/btnMonthView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/primary"
+        android:text="Monatsansicht"
+        android:textSize="20sp"
+        />
+
+
+
+
+
+</LinearLayout>
